@@ -1,0 +1,38 @@
+Sentiment,Learning Effect,Learning Aspect,Weight
+Negative,I do not use AI,I do not use AI,1.0
+Negative,Improves learning,Completing assignments,0.6666666666666666
+Negative,Improves learning,Improving writing,1.5
+Negative,Improves learning,Saving time,1.5
+Negative,Improves learning,Solving problems,1.6666666666666665
+Negative,Improves learning,Studying for exams,2.1666666666666665
+Negative,Improves learning,Understanding difficult concepts,3.5
+Negative,Negatively affects learning,Completing assignments,2.0
+Negative,Negatively affects learning,Improving writing,1.0
+Negative,Negatively affects learning,Saving time,1.3333333333333333
+Negative,Negatively affects learning,Solving problems,0.8333333333333333
+Negative,Negatively affects learning,Studying for exams,2.1666666666666665
+Negative,Negatively affects learning,Understanding difficult concepts,2.6666666666666665
+Negative,No noticeable effect,Improving writing,0.6666666666666666
+Negative,No noticeable effect,Saving time,0.6666666666666666
+Negative,No noticeable effect,Studying for exams,1.1666666666666665
+Negative,No noticeable effect,Understanding difficult concepts,1.5
+Positive,Improves learning,Completing assignments,6.0
+Positive,Improves learning,Creating outlines to ensure I address all aspects ,0.3333333333333333
+Positive,Improves learning,Improving writing,3.6666666666666665
+Positive,Improves learning,Saving time,8.5
+Positive,Improves learning,Solving problems,8.0
+Positive,Improves learning,Studying for exams,17.166666666666664
+Positive,Improves learning,Understanding difficult concepts,13.333333333333332
+Positive,Negatively affects learning,AI has not helped my learning,0.6666666666666666
+Positive,Negatively affects learning,Completing assignments,0.6666666666666666
+Positive,Negatively affects learning,Improving writing,2.1666666666666665
+Positive,Negatively affects learning,Saving time,0.8333333333333333
+Positive,Negatively affects learning,Solving problems,0.6666666666666666
+Positive,Negatively affects learning,Studying for exams,4.333333333333333
+Positive,Negatively affects learning,Understanding difficult concepts,1.6666666666666665
+Positive,No noticeable effect,AI has not helped my learning,0.3333333333333333
+Positive,No noticeable effect,Completing assignments,1.8333333333333333
+Positive,No noticeable effect,Saving time,1.1666666666666665
+Positive,No noticeable effect,Solving problems,0.6666666666666666
+Positive,No noticeable effect,Studying for exams,1.8333333333333333
+Positive,No noticeable effect,Understanding difficult concepts,2.1666666666666665

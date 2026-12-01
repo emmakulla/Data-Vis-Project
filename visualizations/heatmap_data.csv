@@ -1,0 +1,301 @@
+Year,Hours,Attitude,Students
+First year,0-10,1,0
+First year,0-10,2,0
+First year,0-10,3,0
+First year,0-10,4,0
+First year,0-10,5,1
+First year,0-10,6,0
+First year,0-10,7,1
+First year,0-10,8,0
+First year,0-10,9,0
+First year,0-10,10,0
+First year,10-20,1,0
+First year,10-20,2,0
+First year,10-20,3,0
+First year,10-20,4,0
+First year,10-20,5,0
+First year,10-20,6,0
+First year,10-20,7,0
+First year,10-20,8,1
+First year,10-20,9,1
+First year,10-20,10,0
+First year,20-30,1,0
+First year,20-30,2,0
+First year,20-30,3,0
+First year,20-30,4,0
+First year,20-30,5,0
+First year,20-30,6,0
+First year,20-30,7,0
+First year,20-30,8,0
+First year,20-30,9,1
+First year,20-30,10,0
+First year,30-40,1,0
+First year,30-40,2,0
+First year,30-40,3,0
+First year,30-40,4,0
+First year,30-40,5,0
+First year,30-40,6,0
+First year,30-40,7,0
+First year,30-40,8,0
+First year,30-40,9,0
+First year,30-40,10,1
+First year,40+,1,0
+First year,40+,2,0
+First year,40+,3,0
+First year,40+,4,0
+First year,40+,5,0
+First year,40+,6,0
+First year,40+,7,0
+First year,40+,8,0
+First year,40+,9,0
+First year,40+,10,0
+Second year,0-10,1,0
+Second year,0-10,2,0
+Second year,0-10,3,0
+Second year,0-10,4,0
+Second year,0-10,5,1
+Second year,0-10,6,0
+Second year,0-10,7,1
+Second year,0-10,8,0
+Second year,0-10,9,0
+Second year,0-10,10,0
+Second year,10-20,1,0
+Second year,10-20,2,0
+Second year,10-20,3,0
+Second year,10-20,4,0
+Second year,10-20,5,0
+Second year,10-20,6,0
+Second year,10-20,7,0
+Second year,10-20,8,0
+Second year,10-20,9,0
+Second year,10-20,10,1
+Second year,20-30,1,0
+Second year,20-30,2,0
+Second year,20-30,3,0
+Second year,20-30,4,0
+Second year,20-30,5,1
+Second year,20-30,6,0
+Second year,20-30,7,0
+Second year,20-30,8,1
+Second year,20-30,9,0
+Second year,20-30,10,0
+Second year,30-40,1,0
+Second year,30-40,2,0
+Second year,30-40,3,0
+Second year,30-40,4,0
+Second year,30-40,5,0
+Second year,30-40,6,0
+Second year,30-40,7,1
+Second year,30-40,8,1
+Second year,30-40,9,0
+Second year,30-40,10,0
+Second year,40+,1,0
+Second year,40+,2,0
+Second year,40+,3,0
+Second year,40+,4,0
+Second year,40+,5,0
+Second year,40+,6,0
+Second year,40+,7,1
+Second year,40+,8,0
+Second year,40+,9,0
+Second year,40+,10,0
+Third year,0-10,1,0
+Third year,0-10,2,1
+Third year,0-10,3,2
+Third year,0-10,4,1
+Third year,0-10,5,0
+Third year,0-10,6,0
+Third year,0-10,7,4
+Third year,0-10,8,1
+Third year,0-10,9,0
+Third year,0-10,10,1
+Third year,10-20,1,0
+Third year,10-20,2,0
+Third year,10-20,3,0
+Third year,10-20,4,0
+Third year,10-20,5,0
+Third year,10-20,6,0
+Third year,10-20,7,2
+Third year,10-20,8,2
+Third year,10-20,9,2
+Third year,10-20,10,0
+Third year,20-30,1,0
+Third year,20-30,2,0
+Third year,20-30,3,0
+Third year,20-30,4,0
+Third year,20-30,5,1
+Third year,20-30,6,0
+Third year,20-30,7,0
+Third year,20-30,8,0
+Third year,20-30,9,2
+Third year,20-30,10,0
+Third year,30-40,1,0
+Third year,30-40,2,0
+Third year,30-40,3,0
+Third year,30-40,4,0
+Third year,30-40,5,0
+Third year,30-40,6,0
+Third year,30-40,7,1
+Third year,30-40,8,0
+Third year,30-40,9,0
+Third year,30-40,10,0
+Third year,40+,1,0
+Third year,40+,2,0
+Third year,40+,3,0
+Third year,40+,4,0
+Third year,40+,5,0
+Third year,40+,6,0
+Third year,40+,7,1
+Third year,40+,8,0
+Third year,40+,9,0
+Third year,40+,10,1
+Fourth year,0-10,1,0
+Fourth year,0-10,2,1
+Fourth year,0-10,3,2
+Fourth year,0-10,4,0
+Fourth year,0-10,5,3
+Fourth year,0-10,6,3
+Fourth year,0-10,7,6
+Fourth year,0-10,8,2
+Fourth year,0-10,9,1
+Fourth year,0-10,10,0
+Fourth year,10-20,1,0
+Fourth year,10-20,2,0
+Fourth year,10-20,3,0
+Fourth year,10-20,4,1
+Fourth year,10-20,5,2
+Fourth year,10-20,6,1
+Fourth year,10-20,7,3
+Fourth year,10-20,8,4
+Fourth year,10-20,9,4
+Fourth year,10-20,10,0
+Fourth year,20-30,1,0
+Fourth year,20-30,2,0
+Fourth year,20-30,3,0
+Fourth year,20-30,4,0
+Fourth year,20-30,5,0
+Fourth year,20-30,6,3
+Fourth year,20-30,7,0
+Fourth year,20-30,8,2
+Fourth year,20-30,9,1
+Fourth year,20-30,10,1
+Fourth year,30-40,1,0
+Fourth year,30-40,2,0
+Fourth year,30-40,3,0
+Fourth year,30-40,4,1
+Fourth year,30-40,5,0
+Fourth year,30-40,6,0
+Fourth year,30-40,7,1
+Fourth year,30-40,8,0
+Fourth year,30-40,9,0
+Fourth year,30-40,10,2
+Fourth year,40+,1,0
+Fourth year,40+,2,0
+Fourth year,40+,3,0
+Fourth year,40+,4,0
+Fourth year,40+,5,0
+Fourth year,40+,6,0
+Fourth year,40+,7,1
+Fourth year,40+,8,0
+Fourth year,40+,9,0
+Fourth year,40+,10,0
+Fifth year or above,0-10,1,0
+Fifth year or above,0-10,2,2
+Fifth year or above,0-10,3,1
+Fifth year or above,0-10,4,0
+Fifth year or above,0-10,5,0
+Fifth year or above,0-10,6,0
+Fifth year or above,0-10,7,1
+Fifth year or above,0-10,8,0
+Fifth year or above,0-10,9,0
+Fifth year or above,0-10,10,0
+Fifth year or above,10-20,1,0
+Fifth year or above,10-20,2,0
+Fifth year or above,10-20,3,1
+Fifth year or above,10-20,4,0
+Fifth year or above,10-20,5,1
+Fifth year or above,10-20,6,0
+Fifth year or above,10-20,7,0
+Fifth year or above,10-20,8,0
+Fifth year or above,10-20,9,0
+Fifth year or above,10-20,10,0
+Fifth year or above,20-30,1,0
+Fifth year or above,20-30,2,0
+Fifth year or above,20-30,3,0
+Fifth year or above,20-30,4,0
+Fifth year or above,20-30,5,0
+Fifth year or above,20-30,6,0
+Fifth year or above,20-30,7,1
+Fifth year or above,20-30,8,1
+Fifth year or above,20-30,9,0
+Fifth year or above,20-30,10,0
+Fifth year or above,30-40,1,0
+Fifth year or above,30-40,2,0
+Fifth year or above,30-40,3,0
+Fifth year or above,30-40,4,0
+Fifth year or above,30-40,5,0
+Fifth year or above,30-40,6,0
+Fifth year or above,30-40,7,0
+Fifth year or above,30-40,8,0
+Fifth year or above,30-40,9,0
+Fifth year or above,30-40,10,0
+Fifth year or above,40+,1,0
+Fifth year or above,40+,2,0
+Fifth year or above,40+,3,0
+Fifth year or above,40+,4,0
+Fifth year or above,40+,5,0
+Fifth year or above,40+,6,0
+Fifth year or above,40+,7,0
+Fifth year or above,40+,8,0
+Fifth year or above,40+,9,0
+Fifth year or above,40+,10,0
+Graduate student,0-10,1,0
+Graduate student,0-10,2,0
+Graduate student,0-10,3,0
+Graduate student,0-10,4,2
+Graduate student,0-10,5,1
+Graduate student,0-10,6,0
+Graduate student,0-10,7,1
+Graduate student,0-10,8,1
+Graduate student,0-10,9,0
+Graduate student,0-10,10,0
+Graduate student,10-20,1,0
+Graduate student,10-20,2,0
+Graduate student,10-20,3,0
+Graduate student,10-20,4,0
+Graduate student,10-20,5,0
+Graduate student,10-20,6,0
+Graduate student,10-20,7,0
+Graduate student,10-20,8,1
+Graduate student,10-20,9,0
+Graduate student,10-20,10,1
+Graduate student,20-30,1,0
+Graduate student,20-30,2,0
+Graduate student,20-30,3,0
+Graduate student,20-30,4,0
+Graduate student,20-30,5,0
+Graduate student,20-30,6,0
+Graduate student,20-30,7,1
+Graduate student,20-30,8,1
+Graduate student,20-30,9,0
+Graduate student,20-30,10,2
+Graduate student,30-40,1,0
+Graduate student,30-40,2,0
+Graduate student,30-40,3,0
+Graduate student,30-40,4,0
+Graduate student,30-40,5,0
+Graduate student,30-40,6,0
+Graduate student,30-40,7,0
+Graduate student,30-40,8,0
+Graduate student,30-40,9,0
+Graduate student,30-40,10,0
+Graduate student,40+,1,0
+Graduate student,40+,2,0
+Graduate student,40+,3,0
+Graduate student,40+,4,0
+Graduate student,40+,5,0
+Graduate student,40+,6,0
+Graduate student,40+,7,0
+Graduate student,40+,8,1
+Graduate student,40+,9,0
+Graduate student,40+,10,1
