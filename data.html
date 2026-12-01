@@ -1,1 +1,480 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A Deeper Dive | Helpful or Harmful?</title><link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/vega@5"></script><script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script><script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script><script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script></head><body><header><a class="brand" href="index.html">HELPFUL OR HARMFUL?</a><nav><a href="index.html">Home</a><a href="team.html">Who We Are</a><a href="data.html" aria-current="page">A Deeper Dive</a><a href="analysis.html">Analysis & Conclusion</a></nav></header><main><section class="hero"><span class="eyebrow">THE DATA / EIGHT PERSPECTIVES</span><h1>A Deeper Dive</h1><p>Explore student attitudes, AI usage and learning outcomes.</p></section><section><div class="jump"><a href="#figure-1">Figure 1</a><a href="#figure-2">Figure 2</a><a href="#figure-3">Figure 3</a><a href="#figure-4">Figure 4</a><a href="#figure-5">Figure 5</a><a href="#figure-6">Figure 6</a><a href="#figure-7">Figure 7</a><a href="#figure-8">Figure 8</a></div><div class="figure-grid"><article id="figure-1"><span class="eyebrow">VISUALIZATION 01 / BUBBLE CHART</span><h3>Changing attitudes toward AI</h3><div class="placeholder">Figure 01<small>Insert completed visualization here</small></div><p class="instructions">Interaction instructions: to be added if interactive.</p><p class="takeaway"><b>Takeaway.</b> Add the interpretation of this visualization here.</p></article><article id="figure-2"><span class="eyebrow">VISUALIZATION 02 / BAR CHART</span><h3>AI usage by field of study</h3><div class="placeholder">Figure 02<small>Insert completed visualization here</small></div><p class="instructions">Interaction instructions: to be added if interactive.</p><p class="takeaway"><b>Takeaway.</b> Add the interpretation of this visualization here.</p></article><article class="wide" id="figure-3"><span class="eyebrow">VISUALIZATION 03</span><h3>Does attitude relate to AI usage?</h3><p>Choose an academic year and hover over a cell to see the number of respondents.</p><p class="status">Preview · replace with Altair export</p><div id="heat" class="chart"></div><p class="takeaway"><b>Takeaway.</b> 79 respondents rated their attitude at least 6 out of 10. All four respondents rating AI a 2 reported 0–10 hours of weekly use. This is an association, not evidence of causation.</p></article><article class="wide" id="figure-4"><span class="eyebrow">VISUALIZATION 04</span><h3>From sentiment to learning outcomes</h3><p>Hover over a connection to inspect its weighted count. Drag nodes to explore the layout.</p><p class="status">Preview · replace with Tableau Viz Extension</p><div id="sankey" class="chart"></div><p class="takeaway"><b>Takeaway.</b> 68 respondents reported improved learning, while 21 reported harmful effects. Studying for exams and understanding difficult concepts were frequently selected benefits.</p><details><summary>How we classified and weighted responses</summary><p>Scores 1–5 are labeled negative and 6–10 positive for this binary analysis. Each respondent contributes one unit of flow, divided equally among their selected learning benefits. Thus the second-stage flows are weighted rather than raw selection counts. Date-formatted October 20 entries were interpreted as 10–20 hours; exact 30 and 40 values were placed in the higher ranges.</p></details></article><article id="figure-5"><span class="eyebrow">VISUALIZATION 05 / PLATFORM COMPARISON</span><h3>AI platforms and use cases</h3><div class="placeholder">Figure 05<small>Insert completed visualization here</small></div><p class="instructions">Interaction instructions: to be added if interactive.</p><p class="takeaway"><b>Takeaway.</b> Add the interpretation of this visualization here.</p></article><article id="figure-6"><span class="eyebrow">VISUALIZATION 06 / SCATTER PLOT</span><h3>Attitude and weekly usage</h3><div class="placeholder">Figure 06<small>Insert completed visualization here</small></div><p class="instructions">Interaction instructions: to be added if interactive.</p><p class="takeaway"><b>Takeaway.</b> Add the interpretation of this visualization here.</p></article><article id="figure-7"><span class="eyebrow">VISUALIZATION 07 / GAUGE CHARTS</span><h3>Clarity of AI expectations</h3><div class="placeholder">Figure 07<small>Insert completed visualization here</small></div><p class="instructions">Interaction instructions: to be added if interactive.</p><p class="takeaway"><b>Takeaway.</b> Add the interpretation of this visualization here.</p></article><article id="figure-8"><span class="eyebrow">VISUALIZATION 08 / FILTERED BAR CHART</span><h3>AI behavior by sentiment</h3><div class="placeholder">Figure 08<small>Insert completed visualization here</small></div><p class="instructions">Planned filters: weekly hours, purposes, reliance, assignment assistance, excitement and concerns.</p><p class="takeaway"><b>Takeaway.</b> Add the interpretation of this visualization here.</p></article></div></section></main><footer>Group 6 · DS4200 · Professor Xiaoyi Yang · Northeastern University</footer><script src="data.js"></script><script src="script.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>A Deeper Dive | Helpful or Harmful?</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Visualization libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+    <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <a class="brand" href="index.html">
+            HELPFUL OR HARMFUL?
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="team.html">Who We Are</a>
+            <a href="data.html" aria-current="page">A Deeper Dive</a>
+            <a href="analysis.html">Analysis &amp; Conclusion</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- Page Introduction -->
+        <section class="hero">
+
+            <span class="eyebrow">
+                THE DATA / EIGHT PERSPECTIVES
+            </span>
+
+            <h1>A Deeper Dive</h1>
+
+            <p>
+                Explore student attitudes, AI usage, and learning
+                outcomes through eight data visualizations.
+            </p>
+
+        </section>
+
+
+        <!-- Visualization Navigation -->
+        <section>
+
+            <div class="jump">
+                <a href="#figure-1">Figure 1</a>
+                <a href="#figure-2">Figure 2</a>
+                <a href="#figure-3">Figure 3</a>
+                <a href="#figure-4">Figure 4</a>
+                <a href="#figure-5">Figure 5</a>
+                <a href="#figure-6">Figure 6</a>
+                <a href="#figure-7">Figure 7</a>
+                <a href="#figure-8">Figure 8</a>
+            </div>
+
+
+            <div class="figure-grid">
+
+
+                <!-- ===================================== -->
+                <!-- FIGURE 1: BUBBLE CHART                -->
+                <!-- Altair | Interactive                  -->
+                <!-- ===================================== -->
+
+                <article id="figure-1">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 01 / BUBBLE CHART
+                    </span>
+
+                    <h3>Changing attitudes toward AI</h3>
+
+                    <p>
+                        Explore how students' sentiments toward AI
+                        have evolved over the past three years.
+                    </p>
+
+                    <!-- Replace placeholder with visualization -->
+
+                    <div class="placeholder">
+                        Figure 01
+                        <small>
+                            Insert completed visualization here
+                        </small>
+                    </div>
+
+                    <p class="instructions">
+                        Select a time period to explore how
+                        students' attitudes have changed.
+                    </p>
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        Add the interpretation of this
+                        visualization here.
+                    </p>
+
+                </article>
+
+
+                <!-- ===================================== -->
+                <!-- FIGURE 2: BAR CHART                   -->
+                <!-- Altair | Static                       -->
+                <!-- ===================================== -->
+
+                <article id="figure-2">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 02 / BAR CHART
+                    </span>
+
+                    <h3>AI usage by field of study</h3>
+
+                    <p>
+                        Compare weekly AI usage across
+                        different academic disciplines.
+                    </p>
+
+                    <!-- Replace placeholder with visualization -->
+
+                    <div class="placeholder">
+                        Figure 02
+                        <small>
+                            Insert completed visualization here
+                        </small>
+                    </div>
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        Add the interpretation of this
+                        visualization here.
+                    </p>
+
+                </article>
+
+
+                <!-- ===================================== -->
+                <!-- FIGURE 3: HEAT MAP                    -->
+                <!-- Altair | Interactive                  -->
+                <!-- ===================================== -->
+
+                <article class="wide" id="figure-3">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 03 / HEAT MAP
+                    </span>
+
+                    <h3>Does attitude relate to AI usage?</h3>
+
+                    <p>
+                        This visualization explores the relationship
+                        between students' attitudes toward AI and
+                        the number of hours they spend using AI
+                        tools each week.
+                    </p>
+
+                    <p class="instructions">
+                        Select an academic year from the dropdown
+                        menu to filter the visualization. Hover
+                        over any cell to see the number of
+                        respondents in that category.
+                    </p>
+
+                    <!-- Interactive Altair Heat Map -->
+
+                    <iframe
+                        src="visualizations/heatmap.html"
+                        title="AI Attitude vs. Weekly Usage"
+                        width="100%"
+                        height="520"
+                        style="border: none;"
+                        loading="lazy">
+                    </iframe>
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        The heat map suggests a positive relationship
+                        between weekly AI usage and students'
+                        attitudes toward AI. Students who spend
+                        more time using AI generally report more
+                        favorable attitudes toward the technology.
+                        However, this relationship does not
+                        establish causation, and the smaller
+                        number of respondents in higher usage
+                        categories should be considered when
+                        interpreting the results.
+                    </p>
+
+                </article>
+
+
+                <!-- ===================================== -->
+                <!-- FIGURE 4: SANKEY DIAGRAM              -->
+                <!-- Tableau | Interactive                 -->
+                <!-- ===================================== -->
+
+                <article class="wide" id="figure-4">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 04 / SANKEY DIAGRAM
+                    </span>
+
+                    <h3>From sentiment to learning outcomes</h3>
+
+                    <p>
+                        Explore how positive and negative
+                        attitudes toward AI relate to students'
+                        perceived learning outcomes and the
+                        specific aspects of learning that AI
+                        has helped them with.
+                    </p>
+
+                    <p class="instructions">
+                        Hover over a connection to inspect its
+                        weighted count. Drag the nodes to
+                        explore the current layout.
+                    </p>
+
+                    <!-- Temporary Sankey Preview -->
+
+                    <p class="status">
+                        Preview · replace with Tableau Viz Extension
+                    </p>
+
+                    <div id="sankey" class="chart"></div>
+
+                    <!-- Insert final Tableau embed here -->
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        Students report both positive and negative
+                        effects of AI on their learning. The
+                        diagram illustrates how overall attitudes
+                        toward AI connect to perceived learning
+                        outcomes and specific academic benefits.
+                        These relationships help us understand
+                        the complexities of students' experiences
+                        with AI beyond their overall sentiment.
+                    </p>
+
+                    <details>
+
+                        <summary>
+                            How we classified and weighted responses
+                        </summary>
+
+                        <p>
+                            Attitude scores from 1 to 5 are
+                            classified as negative, while scores
+                            from 6 to 10 are classified as positive
+                            for this binary analysis.
+                        </p>
+
+                        <p>
+                            Each respondent contributes one unit
+                            of flow, divided equally among their
+                            selected learning benefits. This
+                            prevents respondents who selected
+                            multiple benefits from being
+                            disproportionately represented.
+                        </p>
+
+                        <p>
+                            The resulting connections represent
+                            weighted respondent counts rather
+                            than raw selection counts.
+                        </p>
+
+                    </details>
+
+                </article>
+
+
+                <!-- ===================================== -->
+                <!-- FIGURE 5: PLATFORM COMPARISON         -->
+                <!-- Altair | Interactive                  -->
+                <!-- ===================================== -->
+
+                <article id="figure-5">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 05 / PLATFORM COMPARISON
+                    </span>
+
+                    <h3>AI platforms and use cases</h3>
+
+                    <p>
+                        Examine the relationship between the
+                        AI platforms students use and their
+                        primary reasons for using them.
+                    </p>
+
+                    <!-- Replace placeholder with visualization -->
+
+                    <div class="placeholder">
+                        Figure 05
+                        <small>
+                            Insert completed visualization here
+                        </small>
+                    </div>
+
+                    <p class="instructions">
+                        Interaction instructions to be added.
+                    </p>
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        Add the interpretation of this
+                        visualization here.
+                    </p>
+
+                </article>
+
+
+                <!-- ===================================== -->
+                <!-- FIGURE 6: SCATTER PLOT                -->
+                <!-- Altair | Interactive                  -->
+                <!-- ===================================== -->
+
+                <article id="figure-6">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 06 / SCATTER PLOT
+                    </span>
+
+                    <h3>Attitude and weekly usage</h3>
+
+                    <p>
+                        Investigate the relationship between
+                        students' attitudes toward AI and
+                        their weekly usage.
+                    </p>
+
+                    <!-- Replace placeholder with visualization -->
+
+                    <div class="placeholder">
+                        Figure 06
+                        <small>
+                            Insert completed visualization here
+                        </small>
+                    </div>
+
+                    <p class="instructions">
+                        Interaction instructions to be added.
+                    </p>
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        Add the interpretation of this
+                        visualization here.
+                    </p>
+
+                </article>
+
+
+                <!-- ===================================== -->
+                <!-- FIGURE 7: SOLID GAUGE CHARTS          -->
+                <!-- Tableau | Static                      -->
+                <!-- ===================================== -->
+
+                <article id="figure-7">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 07 / GAUGE CHARTS
+                    </span>
+
+                    <h3>Clarity of AI expectations</h3>
+
+                    <p>
+                        Compare the percentage of students
+                        across academic colleges who feel
+                        unclear about expectations surrounding
+                        AI use in their coursework.
+                    </p>
+
+                    <!-- Replace placeholder with visualization -->
+
+                    <div class="placeholder">
+                        Figure 07
+                        <small>
+                            Insert completed visualization here
+                        </small>
+                    </div>
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        Add the interpretation of this
+                        visualization here.
+                    </p>
+
+                </article>
+
+
+                <!-- ===================================== -->
+                <!-- FIGURE 8: FILTERED BAR CHART          -->
+                <!-- Altair | Interactive                  -->
+                <!-- ===================================== -->
+
+                <article id="figure-8">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 08 / FILTERED BAR CHART
+                    </span>
+
+                    <h3>AI behavior by sentiment</h3>
+
+                    <p>
+                        Explore how students with different
+                        sentiments toward AI vary in their
+                        usage, reliance, excitement, and concerns.
+                    </p>
+
+                    <!-- Replace placeholder with visualization -->
+
+                    <div class="placeholder">
+                        Figure 08
+                        <small>
+                            Insert completed visualization here
+                        </small>
+                    </div>
+
+                    <p class="instructions">
+                        Filter responses by sentiment and
+                        explore the following categories:
+                    </p>
+
+                    <ul>
+                        <li>Weekly AI usage</li>
+                        <li>Primary purposes of AI use</li>
+                        <li>Reliance on AI</li>
+                        <li>Assignments involving AI assistance</li>
+                        <li>Excitement about AI</li>
+                        <li>Concerns about AI</li>
+                    </ul>
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        Add the interpretation of this
+                        visualization here.
+                    </p>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+        Group 6 · DS4200 · Professor Xiaoyi Yang · Northeastern University
+    </footer>
+
+
+    <!-- Visualization Scripts -->
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
