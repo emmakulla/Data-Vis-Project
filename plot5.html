@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-476fcf7f97c2c2ebecc62d1f749af1ed"}, "mark": {"type": "bar"}, "encoding": {"tooltip": [{"field": "AI_Platform", "title": "AI Platform", "type": "nominal"}, {"field": "Purpose", "title": "Purpose", "type": "nominal"}, {"field": "Count", "title": "Number of Students", "type": "quantitative"}], "x": {"field": "Count", "scale": {"domain": [0, 80]}, "title": "Number of Students", "type": "quantitative"}, "y": {"axis": {"labelLimit": 400}, "field": "Purpose", "sort": "-x", "title": "Purpose of AI Use", "type": "nominal"}}, "height": 300, "params": [{"name": "param_1", "select": {"type": "point", "fields": ["AI_Platform"]}, "bind": {"input": "select", "options": ["ChatGPT", "Claude", "Gemini", "Microsoft Copilot", "DeepSeek"], "name": "AI Platform:"}, "value": "ChatGPT"}], "title": "AI Usage Purposes Among Users of Different AI Platforms", "transform": [{"filter": {"param": "param_1"}}], "width": 650, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-476fcf7f97c2c2ebecc62d1f749af1ed": [{"AI_Platform": "ChatGPT", "Purpose": "Academic work", "Count": 76}, {"AI_Platform": "ChatGPT", "Purpose": "Career-related tasks", "Count": 51}, {"AI_Platform": "ChatGPT", "Purpose": "Creative projects", "Count": 5}, {"AI_Platform": "ChatGPT", "Purpose": "Entertainment", "Count": 2}, {"AI_Platform": "ChatGPT", "Purpose": "Personal tasks & Everyday Problem-Solving", "Count": 31}, {"AI_Platform": "Claude", "Purpose": "Academic work", "Count": 65}, {"AI_Platform": "Claude", "Purpose": "Career-related tasks", "Count": 52}, {"AI_Platform": "Claude", "Purpose": "Creative projects", "Count": 5}, {"AI_Platform": "Claude", "Purpose": "Entertainment", "Count": 2}, {"AI_Platform": "Claude", "Purpose": "Personal tasks & Everyday Problem-Solving", "Count": 24}, {"AI_Platform": "DeepSeek", "Purpose": "Academic work", "Count": 3}, {"AI_Platform": "DeepSeek", "Purpose": "Career-related tasks", "Count": 2}, {"AI_Platform": "DeepSeek", "Purpose": "Personal tasks & Everyday Problem-Solving", "Count": 3}, {"AI_Platform": "Gemini", "Purpose": "Academic work", "Count": 26}, {"AI_Platform": "Gemini", "Purpose": "Career-related tasks", "Count": 15}, {"AI_Platform": "Gemini", "Purpose": "Creative projects", "Count": 5}, {"AI_Platform": "Gemini", "Purpose": "Personal tasks & Everyday Problem-Solving", "Count": 15}, {"AI_Platform": "I do not use AI tools", "Purpose": "I do not use AI", "Count": 1}, {"AI_Platform": "Microsoft Copilot", "Purpose": "Academic work", "Count": 10}, {"AI_Platform": "Microsoft Copilot", "Purpose": "Career-related tasks", "Count": 10}, {"AI_Platform": "Microsoft Copilot", "Purpose": "Creative projects", "Count": 4}, {"AI_Platform": "Microsoft Copilot", "Purpose": "Personal tasks & Everyday Problem-Solving", "Count": 8}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

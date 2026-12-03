@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-3d59cc408e904672721c7e0010a1e9ee"}, "mark": {"type": "boxplot", "extent": 1.5, "size": 45}, "encoding": {"x": {"axis": {"labelAngle": 0}, "field": "Weekly_Hours", "title": "Weekly AI Usage (Hours)", "type": "ordinal"}, "y": {"axis": {"values": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]}, "field": "Attitude", "scale": {"domain": [1, 10]}, "title": "Overall Attitude Toward AI (1\u201310)", "type": "quantitative"}}, "height": 400, "title": "AI Attitude Across Weekly AI Usage Groups", "width": 650, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-3d59cc408e904672721c7e0010a1e9ee": [{"Weekly_Hours": "20-30", "Attitude": 5, "Reliance": 4}, {"Weekly_Hours": "20-30", "Attitude": 8, "Reliance": 5}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 5}, {"Weekly_Hours": "10-20", "Attitude": 9, "Reliance": 5}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 3}, {"Weekly_Hours": "0-10", "Attitude": 8, "Reliance": 3}, {"Weekly_Hours": "20-30", "Attitude": 8, "Reliance": 4}, {"Weekly_Hours": "30-40", "Attitude": 10, "Reliance": 4}, {"Weekly_Hours": "10-20", "Attitude": 8, "Reliance": 3}, {"Weekly_Hours": "10-20", "Attitude": 8, "Reliance": 3}, {"Weekly_Hours": "40 +", "Attitude": 7, "Reliance": 3}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 3}, {"Weekly_Hours": "30-40", "Attitude": 7, "Reliance": 4}, {"Weekly_Hours": "40 +", "Attitude": 10, "Reliance": 5}, {"Weekly_Hours": "20-30", "Attitude": 9, "Reliance": 5}, {"Weekly_Hours": "0-10", "Attitude": 5, "Reliance": 6}, {"Weekly_Hours": "0-10", "Attitude": 3, "Reliance": 2}, {"Weekly_Hours": "20-30", "Attitude": 9, "Reliance": 8}, {"Weekly_Hours": "0-10", "Attitude": 2, "Reliance": 2}, {"Weekly_Hours": "10-20", "Attitude": 8, "Reliance": 8}, {"Weekly_Hours": "30-40", "Attitude": 7, "Reliance": 8}, {"Weekly_Hours": "30-40", "Attitude": 4, "Reliance": 7}, {"Weekly_Hours": "30-40", "Attitude": 10, "Reliance": 9}, {"Weekly_Hours": "10-20", "Attitude": 3, "Reliance": 4}, {"Weekly_Hours": "10-20", "Attitude": 7, "Reliance": 8}, {"Weekly_Hours": "30-40", "Attitude": 10, "Reliance": 9}, {"Weekly_Hours": "10-20", "Attitude": 9, "Reliance": 8}, {"Weekly_Hours": "10-20", "Attitude": 7, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 5}, {"Weekly_Hours": "10-20", "Attitude": 9, "Reliance": 8}, {"Weekly_Hours": "10-20", "Attitude": 8, "Reliance": 6}, {"Weekly_Hours": "10-20", "Attitude": 9, "Reliance": 3}, {"Weekly_Hours": "20-30", "Attitude": 6, "Reliance": 8}, {"Weekly_Hours": "10-20", "Attitude": 5, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 5, "Reliance": 5}, {"Weekly_Hours": "20-30", "Attitude": 10, "Reliance": 10}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 6}, {"Weekly_Hours": "40 +", "Attitude": 10, "Reliance": 10}, {"Weekly_Hours": "10-20", "Attitude": 10, "Reliance": 9}, {"Weekly_Hours": "20-30", "Attitude": 8, "Reliance": 10}, {"Weekly_Hours": "10-20", "Attitude": 4, "Reliance": 7}, {"Weekly_Hours": "40 +", "Attitude": 7, "Reliance": 9}, {"Weekly_Hours": "10-20", "Attitude": 7, "Reliance": 7}, {"Weekly_Hours": "20-30", "Attitude": 6, "Reliance": 6}, {"Weekly_Hours": "0-10", "Attitude": 5, "Reliance": 8}, {"Weekly_Hours": "0-10", "Attitude": 4, "Reliance": 3}, {"Weekly_Hours": "10-20", "Attitude": 7, "Reliance": 6}, {"Weekly_Hours": "0-10", "Attitude": 3, "Reliance": 2}, {"Weekly_Hours": "0-10", "Attitude": 5, "Reliance": 2}, {"Weekly_Hours": "10-20", "Attitude": 8, "Reliance": 5}, {"Weekly_Hours": "0-10", "Attitude": 10, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 3, "Reliance": 5}, {"Weekly_Hours": "0-10", "Attitude": 8, "Reliance": 6}, {"Weekly_Hours": "10-20", "Attitude": 9, "Reliance": 6}, {"Weekly_Hours": "0-10", "Attitude": 2, "Reliance": 5}, {"Weekly_Hours": "10-20", "Attitude": 8, "Reliance": 6}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 6, "Reliance": 8}, {"Weekly_Hours": "10-20", "Attitude": 7, "Reliance": 6}, {"Weekly_Hours": "20-30", "Attitude": 6, "Reliance": 7}, {"Weekly_Hours": "20-30", "Attitude": 8, "Reliance": 9}, {"Weekly_Hours": "10-20", "Attitude": 5, "Reliance": 2}, {"Weekly_Hours": "0-10", "Attitude": 2, "Reliance": 5}, {"Weekly_Hours": "10-20", "Attitude": 8, "Reliance": 7}, {"Weekly_Hours": "30-40", "Attitude": 8, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 2}, {"Weekly_Hours": "10-20", "Attitude": 9, "Reliance": 8}, {"Weekly_Hours": "10-20", "Attitude": 10, "Reliance": 6}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 3}, {"Weekly_Hours": "0-10", "Attitude": 3, "Reliance": 3}, {"Weekly_Hours": "20-30", "Attitude": 10, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 9, "Reliance": 6}, {"Weekly_Hours": "0-10", "Attitude": 2, "Reliance": 5}, {"Weekly_Hours": "0-10", "Attitude": 5, "Reliance": 4}, {"Weekly_Hours": "0-10", "Attitude": 8, "Reliance": 3}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 3}, {"Weekly_Hours": "20-30", "Attitude": 10, "Reliance": 9}, {"Weekly_Hours": "20-30", "Attitude": 7, "Reliance": 10}, {"Weekly_Hours": "0-10", "Attitude": 4, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 6, "Reliance": 5}, {"Weekly_Hours": "20-30", "Attitude": 9, "Reliance": 7}, {"Weekly_Hours": "10-20", "Attitude": 9, "Reliance": 4}, {"Weekly_Hours": "20-30", "Attitude": 8, "Reliance": 6}, {"Weekly_Hours": "0-10", "Attitude": 5, "Reliance": 5}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 6}, {"Weekly_Hours": "40 +", "Attitude": 8, "Reliance": 6}, {"Weekly_Hours": "40 +", "Attitude": 7, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 7}, {"Weekly_Hours": "20-30", "Attitude": 9, "Reliance": 3}, {"Weekly_Hours": "30-40", "Attitude": 7, "Reliance": 9}, {"Weekly_Hours": "0-10", "Attitude": 6, "Reliance": 7}, {"Weekly_Hours": "0-10", "Attitude": 3, "Reliance": 1}, {"Weekly_Hours": "0-10", "Attitude": 4, "Reliance": 3}, {"Weekly_Hours": "10-20", "Attitude": 6, "Reliance": 6}, {"Weekly_Hours": "10-20", "Attitude": 5, "Reliance": 6}, {"Weekly_Hours": "20-30", "Attitude": 7, "Reliance": 8}, {"Weekly_Hours": "20-30", "Attitude": 5, "Reliance": 5}, {"Weekly_Hours": "0-10", "Attitude": 8, "Reliance": 4}, {"Weekly_Hours": "0-10", "Attitude": 7, "Reliance": 6}, {"Weekly_Hours": "10-20", "Attitude": 8, "Reliance": 7}, {"Weekly_Hours": "10-20", "Attitude": 6, "Reliance": 7}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>
