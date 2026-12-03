@@ -392,7 +392,7 @@
                 <!-- Tableau | Static                      -->
                 <!-- ===================================== -->
 
-                <article id="figure-7">
+                <article class="wide" id="figure-7">
 
                     <span class="eyebrow">
                         VISUALIZATION 07 / GAUGE CHARTS
@@ -401,25 +401,39 @@
                     <h3>Clarity of AI expectations</h3>
 
                     <p>
-                        Compare the percentage of students
-                        across academic colleges who feel
-                        unclear about expectations surrounding
-                        AI use in their coursework.
+                        Compare the percentage of Northeastern students
+                        in each college who feel unclear about
+                        expectations surrounding AI use in their
+                        coursework. A student counts as "unclear" if they
+                        disagreed that their professors have clear and
+                        consistent AI expectations, or agreed that they
+                        are confused about when and why AI is allowed.
                     </p>
 
-                    <!-- Replace placeholder with visualization -->
+                    <!-- Altair Solid Gauges (static) -->
 
-                    <div class="placeholder">
-                        Figure 07
-                        <small>
-                            Insert completed visualization here
-                        </small>
-                    </div>
+                    <iframe
+                        src="visualizations/solid_gauges.html"
+                        title="Share of students unclear about AI expectations, by college"
+                        width="100%"
+                        height="370"
+                        style="border: none;"
+                        loading="lazy">
+                    </iframe>
 
                     <p class="takeaway">
                         <b>Takeaway.</b>
-                        Add the interpretation of this
-                        visualization here.
+                        About 4 in 10 Northeastern respondents (41%, 37 of 91)
+                        feel unclear about what their professors expect when it
+                        comes to AI, but this varies widely by college. More than
+                        half of students in Engineering (67%), CAMD (60%) and
+                        Khoury (56%) feel unclear, compared with only about a
+                        quarter in D'Amore-McKim (26%, 12 of 46). This suggests
+                        AI policies are communicated more consistently in some
+                        colleges than others. Several colleges have small samples
+                        (for example, CSSH has 3 respondents and Professional
+                        Studies has 4), so their percentages should be read as
+                        directional, and Bouvé (2 respondents) is not shown.
                     </p>
 
                 </article>
@@ -430,7 +444,7 @@
                 <!-- Altair | Interactive                  -->
                 <!-- ===================================== -->
 
-                <article id="figure-8">
+                <article class="wide" id="figure-8">
 
                     <span class="eyebrow">
                         VISUALIZATION 08 / FILTERED BAR CHART
@@ -442,35 +456,46 @@
                         Explore how students with different
                         sentiments toward AI vary in their
                         usage, reliance, excitement, and concerns.
+                        Sentiment groups are based on attitude toward
+                        AI today (1&ndash;10): Negative (1&ndash;4),
+                        Neutral (5&ndash;6) and Positive (7&ndash;10).
                     </p>
-
-                    <!-- Replace placeholder with visualization -->
-
-                    <div class="placeholder">
-                        Figure 08
-                        <small>
-                            Insert completed visualization here
-                        </small>
-                    </div>
 
                     <p class="instructions">
-                        Filter responses by sentiment and
-                        explore the following categories:
+                        Use the buttons below the chart to filter all six
+                        panels to one sentiment group. The grey tick on each
+                        row marks the value for all students, so you can see
+                        where the selected group differs. Hover over any bar
+                        to see the exact percentage, the number of students,
+                        and the size of the group.
                     </p>
 
-                    <ul>
-                        <li>Weekly AI usage</li>
-                        <li>Primary purposes of AI use</li>
-                        <li>Reliance on AI</li>
-                        <li>Assignments involving AI assistance</li>
-                        <li>Excitement about AI</li>
-                        <li>Concerns about AI</li>
-                    </ul>
+                    <!-- Interactive Altair Filtered Bar Chart -->
+
+                    <iframe
+                        src="visualizations/sentiment_bars.html"
+                        title="AI usage, reliance, excitement and concerns by sentiment toward AI"
+                        width="100%"
+                        height="860"
+                        style="border: none;"
+                        loading="lazy">
+                    </iframe>
 
                     <p class="takeaway">
                         <b>Takeaway.</b>
-                        Add the interpretation of this
-                        visualization here.
+                        Attitude toward AI tracks closely with how much students
+                        use it. 80% of students with a negative attitude use AI
+                        0&ndash;10 hours a week, compared with 29% of positive
+                        students, and 45% of positive students say AI was
+                        involved in more than half of their recent assignments,
+                        compared with 20% of negative students. Concerns,
+                        however, are shared across groups: losing
+                        critical-thinking skills is the top concern overall (55%)
+                        and rises to 80% among negative students, and even 39%
+                        of positive students worry about becoming too dependent
+                        on AI. The negative group is small (15 students), so its
+                        differences should be read as patterns rather than firm
+                        conclusions.
                     </p>
 
                 </article>
