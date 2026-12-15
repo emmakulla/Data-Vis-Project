@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #vis.vega-embed {
+      width: 100%;
+      display: flex;
+    }
+
+    #vis.vega-embed details,
+    #vis.vega-embed details summary {
+      position: relative;
+    }
+  </style>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega@5"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-lite@5.20.1"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
+</head>
+<body>
+  <div id="vis"></div>
+  <script>
+    (function(vegaEmbed) {
+      var spec = {"config": {"view": {"continuousWidth": 300, "continuousHeight": 300}}, "data": {"name": "data-fbb1d5bd211cf7cc0bd6b5e1c3dce6a2"}, "mark": {"type": "bar", "stroke": "white", "strokeWidth": 0.8}, "encoding": {"color": {"field": "Purpose", "legend": {"columns": 2, "labelLimit": 400, "orient": "bottom"}, "scale": {"domain": ["Academic work", "Career-related tasks", "Creative projects", "Entertainment", "Personal tasks & Everyday Problem-Solving"], "range": ["#54278F", "#8074AD", "#B19CD9", "#D8B4E2", "#C77DBB"]}, "title": "Purpose of AI Use", "type": "nominal"}, "order": {"field": "Purpose_Order", "sort": "ascending", "type": "quantitative"}, "tooltip": [{"field": "AI_Platform", "title": "AI Platform", "type": "nominal"}, {"field": "Purpose", "title": "Purpose", "type": "nominal"}, {"field": "Count", "title": "Number of Students", "type": "quantitative"}, {"field": "Percentage", "format": ".1%", "title": "Percentage of Reported Purposes", "type": "quantitative"}], "x": {"axis": {"format": "%"}, "field": "Percentage", "scale": {"domain": [0, 1]}, "stack": "zero", "title": "Percentage of Reported AI Usage Purposes", "type": "quantitative"}, "y": {"field": "AI_Platform", "sort": ["ChatGPT", "Claude", "Gemini", "Microsoft Copilot", "DeepSeek"], "title": "AI Platform", "type": "nominal"}}, "height": 300, "title": "Distribution of AI Usage Purposes by Platform", "width": 650, "$schema": "https://vega.github.io/schema/vega-lite/v5.20.1.json", "datasets": {"data-fbb1d5bd211cf7cc0bd6b5e1c3dce6a2": [{"AI_Platform": "ChatGPT", "Purpose": "Academic work", "Count": 76, "Percentage": 0.46060606060606063, "Purpose_Order": 0}, {"AI_Platform": "ChatGPT", "Purpose": "Career-related tasks", "Count": 51, "Percentage": 0.3090909090909091, "Purpose_Order": 1}, {"AI_Platform": "ChatGPT", "Purpose": "Creative projects", "Count": 5, "Percentage": 0.030303030303030304, "Purpose_Order": 2}, {"AI_Platform": "ChatGPT", "Purpose": "Entertainment", "Count": 2, "Percentage": 0.012121212121212121, "Purpose_Order": 3}, {"AI_Platform": "ChatGPT", "Purpose": "Personal tasks & Everyday Problem-Solving", "Count": 31, "Percentage": 0.18787878787878787, "Purpose_Order": 4}, {"AI_Platform": "Claude", "Purpose": "Academic work", "Count": 65, "Percentage": 0.4391891891891892, "Purpose_Order": 0}, {"AI_Platform": "Claude", "Purpose": "Career-related tasks", "Count": 52, "Percentage": 0.35135135135135137, "Purpose_Order": 1}, {"AI_Platform": "Claude", "Purpose": "Creative projects", "Count": 5, "Percentage": 0.033783783783783786, "Purpose_Order": 2}, {"AI_Platform": "Claude", "Purpose": "Entertainment", "Count": 2, "Percentage": 0.013513513513513514, "Purpose_Order": 3}, {"AI_Platform": "Claude", "Purpose": "Personal tasks & Everyday Problem-Solving", "Count": 24, "Percentage": 0.16216216216216217, "Purpose_Order": 4}, {"AI_Platform": "DeepSeek", "Purpose": "Academic work", "Count": 3, "Percentage": 0.375, "Purpose_Order": 0}, {"AI_Platform": "DeepSeek", "Purpose": "Career-related tasks", "Count": 2, "Percentage": 0.25, "Purpose_Order": 1}, {"AI_Platform": "DeepSeek", "Purpose": "Personal tasks & Everyday Problem-Solving", "Count": 3, "Percentage": 0.375, "Purpose_Order": 4}, {"AI_Platform": "Gemini", "Purpose": "Academic work", "Count": 26, "Percentage": 0.4262295081967213, "Purpose_Order": 0}, {"AI_Platform": "Gemini", "Purpose": "Career-related tasks", "Count": 15, "Percentage": 0.2459016393442623, "Purpose_Order": 1}, {"AI_Platform": "Gemini", "Purpose": "Creative projects", "Count": 5, "Percentage": 0.08196721311475409, "Purpose_Order": 2}, {"AI_Platform": "Gemini", "Purpose": "Personal tasks & Everyday Problem-Solving", "Count": 15, "Percentage": 0.2459016393442623, "Purpose_Order": 4}, {"AI_Platform": "Microsoft Copilot", "Purpose": "Academic work", "Count": 10, "Percentage": 0.3125, "Purpose_Order": 0}, {"AI_Platform": "Microsoft Copilot", "Purpose": "Career-related tasks", "Count": 10, "Percentage": 0.3125, "Purpose_Order": 1}, {"AI_Platform": "Microsoft Copilot", "Purpose": "Creative projects", "Count": 4, "Percentage": 0.125, "Purpose_Order": 2}, {"AI_Platform": "Microsoft Copilot", "Purpose": "Personal tasks & Everyday Problem-Solving", "Count": 8, "Percentage": 0.25, "Purpose_Order": 4}]}};
+      var embedOpt = {"mode": "vega-lite"};
+
+      function showError(el, error){
+          el.innerHTML = ('<div style="color:red;">'
+                          + '<p>JavaScript Error: ' + error.message + '</p>'
+                          + "<p>This usually means there's a typo in your chart specification. "
+                          + "See the javascript console for the full traceback.</p>"
+                          + '</div>');
+          throw error;
+      }
+      const el = document.getElementById('vis');
+      vegaEmbed("#vis", spec, embedOpt)
+        .catch(error => showError(el, error));
+    })(vegaEmbed);
+
+  </script>
+</body>
+</html>

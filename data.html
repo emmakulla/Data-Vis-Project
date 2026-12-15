@@ -52,32 +52,42 @@
 
         </section>
 
-
         <!-- Visualization Navigation -->
         <section>
-
             <div class="jump">
-                <a href="#figure-1">Figure 1</a>
-                <a href="#figure-2">Figure 2</a>
-                <a href="#figure-3">Figure 3</a>
-                <a href="#figure-4">Figure 4</a>
-                <a href="#figure-5">Figure 5</a>
-                <a href="#figure-6">Figure 6</a>
-                <a href="#figure-7">Figure 7</a>
-                <a href="#figure-8">Figure 8</a>
+                <a href="#part-1">Part1: Attitudes</a>
+                <a href="#part-2">Part2: AI Usage</a>
+                <a href="#part-3">Part3: Attitudes &amp; Behavior</a>
+                <a href="#part-4">Part4: Learning &amp; Challenges</a>
             </div>
 
 
             <div class="figure-grid">
+            
+            <!-- PART 1 -->
+            <div class="part-card" id="part-1">
 
+                <div class="section-heading">
+                    <span class="eyebrow">
+                        PART 01 / ATTITUDES
+                    </span>
 
+                    <h2>How do students feel about AI?</h2>
+
+                    <p>
+                        Before examining how students use AI,
+                        we first explore how they feel about
+                        the technology and how their attitudes
+                        have changed over the past three years.
+                    </p>
+            </div>
                 <!-- ===================================== -->
                 <!-- FIGURE 1: BUBBLE CHART                -->
                 <!-- Altair | Interactive                  -->
                 <!-- ===================================== -->
 
                 <article id="figure-1" style="grid-column: 1 / -1;">
-
+                
                     <span class="eyebrow">
                         VISUALIZATION 01 / BUBBLE CHART
                     </span>
@@ -92,13 +102,13 @@
                     <!-- Replace placeholder with visualization -->
 
                     <iframe
-    src="visualizations/ai_sentiment_bubbles%20(1).html"
-    title="Changing attitudes toward AI"
-    width="100%"
-    height="800"
-    style="border: none;"
-    loading="lazy">
-</iframe>
+                        src="visualizations/ai_sentiment_bubbles%20(1).html"
+                        title="Changing attitudes toward AI"
+                        width="100%"
+                        height="800"
+                        style="border: none;"
+                        loading="lazy">
+                    </iframe>
 
                     <p class="instructions">
                         Select a time period to explore how
@@ -113,10 +123,28 @@
                         (25 → 26 → 27), suggesting that growing reliance and optimism coexist with 
                         persistent hesitation.
                     </p>
+                    
 
                 </article>
+            
+            </div>
+            
+            <!-- PART 2 -->
+            <div class="part-card" id="part-2">
 
+                <div class="section-heading">
+                    <span class="eyebrow">
+                        PART 02 / AI USAGE
+                    </span>
 
+                    <h2>How are students using AI?</h2>
+
+                    <p>
+                        Explore how much time students spend
+                        using AI, which platforms they use,
+                        and what they use them for.
+                    </p>
+                </div>
                 <!-- ===================================== -->
                 <!-- FIGURE 2: BAR CHART                   -->
                 <!-- Altair | Static                       -->
@@ -136,12 +164,10 @@
                     </p>
 
                     <img
-    src="visualizations/weekly_ai_usage.png"
-    alt="Weekly AI use by field of study"
-    style="display: block; width: 100%; height: auto;"
-    loading="lazy">
-                        </small>
-                    </div>
+                        src="visualizations/weekly_ai_usage.png"
+                        alt="Weekly AI use by field of study"
+                        style="display: block; width: 100%; height: auto;"
+                        loading="lazy">
 
                     <p class="takeaway">
                         <b>Takeaway.</b>
@@ -153,16 +179,75 @@
 
                 </article>
 
+                <!-- ===================================== -->
+                <!-- FIGURE 3: PLATFORM COMPARISON         -->
+                <!-- Altair | Statics                      -->
+                <!-- ===================================== -->
+
+                <article id="figure-3">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 03 / PLATFORM COMPARISON
+                    </span>
+
+                    <h3>AI platforms and use cases</h3>
+
+                    <p>
+                        Compare the distribution of reported AI usage purposes across different AI platforms.
+                    </p>
+
+                    <p class="instructions">
+                        Each bar represents the distribution of reported AI usage purposes among users of a specific platform. 
+                        Hover over each segment to see the corresponding purpose and number of students.
+                    </p>
+
+                    <iframe
+                        src="AIplatforms&use.html"
+                        width="100%"
+                        height="500"
+                        style="border: none;">
+                    </iframe>
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        Academic work is the most common purpose across every platform. 
+                        ChatGPT and Claude show similar usage patterns, with academic work ranking first, 
+                        followed by career-related tasks and personal problem-solving.
+                        Among Microsoft Copilot users, academic work and career-related tasks are equally common, 
+                        while career-related and personal tasks are equally common among Gemini users. 
+                        Across all platform, creative projects and entertainment are less frequently reported, 
+                        suggesting that students primarily use AI for academic work, career development, and everyday problem-solving.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <!-- PART 3 -->
+            <div class="part-card" id="part-3">
+                <div class="section-heading">
+                    <span class="eyebrow">
+                        PART 03 / ATTITUDES AND BEHAVIOR
+                    </span>
+
+                    <h2>How do attitudes relate to AI usage?</h2>
+
+                    <p>
+                        Examine how students' attitudes toward
+                        AI are associated with usage frequency,
+                        reliance, and other AI-related behaviors.
+                    </p>    
+                </div>
 
                 <!-- ===================================== -->
-                <!-- FIGURE 3: HEAT MAP                    -->
+                <!-- FIGURE 4: HEAT MAP                    -->
                 <!-- Altair | Interactive                  -->
                 <!-- ===================================== -->
 
                 <article class="wide" id="figure-3">
 
                     <span class="eyebrow">
-                        VISUALIZATION 03 / HEAT MAP
+                        VISUALIZATION 04 / HEAT MAP
                     </span>
 
                     <h3>Does attitude relate to AI usage?</h3>
@@ -213,17 +298,140 @@
                     </p>
 
                 </article>
+                <!-- ===================================== -->
+                <!-- FIGURE 5: Box PLOT                    -->
+                <!-- Altair | Interactive                  -->
+                <!-- ===================================== -->
 
+                <article id="figure-5">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 05 / BOX PLOT
+                    </span>
+
+                    <h3>Attitude and Weekly Usage</h3>
+
+                    <p>
+                        Investigate the relationship between
+                        students' attitudes toward AI and
+                        their weekly usage.
+                    </p>
+
+                    <p class="instructions">
+                        Compare the median and distribution of attitude scores across different weekly AI usage groups. 
+                        Hover over each box to view the number of students, median attitude score, and quartiles.
+                    </p>
+
+                    <iframe
+                        src="Attitude_and_Weekly_Usage.html"
+                        width="100%"
+                        height="550"
+                        style="border: none;"
+                        title="AI Attitude Across Weekly AI Usage Groups">
+                    </iframe>
+
+                    
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        Students who spend more time using AI generally have more positive attitudes toward it, but the relationship is not linear. 
+                        Students who use AI for 0–10 hours per week have the lowest median attitude score of 6 and widest range of scores, 
+                        while both the 10–20 and 20–30 hours group have the highest median score of 8. 
+                        Beyond 30 hours, the median decreases slightly to 7.5, showing that heavier usage does not necessarily lead to a more positive attitude.
+                        Although the 40+ hours group does not have the highest median attitude score, all students in this group reported scores of 7 or higher.
+                    </p>
+
+                </article>
+                <!-- ===================================== -->
+                <!-- FIGURE 6: FILTERED BAR CHART          -->
+                <!-- Altair | Interactive                  -->
+                <!-- ===================================== -->
+
+                <article class="wide" id="figure-6">
+
+                    <span class="eyebrow">
+                        VISUALIZATION 06 / FILTERED BAR CHART
+                    </span>
+
+                    <h3>AI behavior by sentiment</h3>
+
+                    <p>
+                        Explore how students with different
+                        sentiments toward AI vary in their
+                        usage, reliance, excitement, and concerns.
+                        Sentiment groups are based on attitude toward
+                        AI today (1&ndash;10): Negative (1&ndash;4),
+                        Neutral (5&ndash;6) and Positive (7&ndash;10).
+                    </p>
+
+                    <p class="instructions">
+                        Use the buttons below the chart to filter all six
+                        panels to one sentiment group. The grey tick on each
+                        row marks the value for all students, so you can see
+                        where the selected group differs. Hover over any bar
+                        to see the exact percentage, the number of students,
+                        and the size of the group.
+                    </p>
+
+                    <!-- Interactive Altair Filtered Bar Chart -->
+
+                    <iframe
+                        src="sentiment_bars.html"
+                        title="AI usage, reliance, excitement and concerns by sentiment toward AI"
+                        width="100%"
+                        height="860"
+                        style="border: none;"
+                        loading="lazy">
+                    </iframe>
+
+                    <p class="takeaway">
+                        <b>Takeaway.</b>
+                        Attitude toward AI tracks closely with how much students
+                        use it. 80% of students with a negative attitude use AI
+                        0&ndash;10 hours a week, compared with 29% of positive
+                        students, and 45% of positive students say AI was
+                        involved in more than half of their recent assignments,
+                        compared with 20% of negative students. Concerns,
+                        however, are shared across groups: losing
+                        critical-thinking skills is the top concern overall (55%)
+                        and rises to 80% among negative students, and even 39%
+                        of positive students worry about becoming too dependent
+                        on AI. The negative group is small (15 students), so its
+                        differences should be read as patterns rather than firm
+                        conclusions.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <!-- PART 4 -->
+            <div class="part-card" id="part-4">
+
+                <div class="section-heading">
+                    <span class="eyebrow">
+                        PART 04 / LEARNING OUTCOMES AND CHALLENGES
+                    </span>
+
+                    <h2>Is AI helpful or harmful to learning?</h2>
+
+                    <p>
+                        Explore how students perceive AI's
+                        impact on their learning and whether
+                        they understand AI expectations
+                        in their coursework.
+                    </p>
+            </div>
 
                 <!-- ===================================== -->
-                <!-- FIGURE 4: SANKEY DIAGRAM              -->
+                <!-- FIGURE 7: SANKEY DIAGRAM              -->
                 <!-- Tableau | Interactive                 -->
                 <!-- ===================================== -->
 
-                <article class="wide" id="figure-4">
+                <article class="wide" id="figure-7">
 
                     <span class="eyebrow">
-                        VISUALIZATION 04 / SANKEY DIAGRAM
+                        VISUALIZATION 07 / SANKEY DIAGRAM
                     </span>
 
                     <h3>From sentiment to learning outcomes</h3>
@@ -303,105 +511,15 @@
 
                 </article>
 
-
                 <!-- ===================================== -->
-                <!-- FIGURE 5: PLATFORM COMPARISON         -->
-                <!-- Altair | Interactive                  -->
-                <!-- ===================================== -->
-
-                <article id="figure-5">
-
-                    <span class="eyebrow">
-                        VISUALIZATION 05 / PLATFORM COMPARISON
-                    </span>
-
-                    <h3>AI platforms and use cases</h3>
-
-                    <p>
-                        Examine the relationship between the
-                        AI platforms students use and their
-                        primary reasons for using them.
-                    </p>
-
-                    <p class="instructions">
-                        Select an AI platform from the dropdown menu to explore the most common AI usage purposes among its users.
-                    </p>
-
-                    <iframe
-                        src="plot5.html"
-                        width="100%"
-                        height="500"
-                        style="border: none;">
-                    </iframe>
-
-                    <p class="takeaway">
-                        <b>Takeaway.</b>
-                        Academic work is the most common purpose across every platform. 
-                        ChatGPT and Claude have the largest user bases among our respondents and show similar usage patterns, 
-                        with academic work ranking first, followed by career-related tasks and personal problem-solving. 
-                        Among Microsoft Copilot users, academic work and career-related tasks are equally common, 
-                        while career-related and personal tasks are equally common among Gemini users. 
-                        Across all platform, creative projects and entertainment are less frequently reported, 
-                        suggesting that students primarily use AI for academic work, career development, and everyday problem-solving.
-                    </p>
-
-                </article>
-
-
-                <!-- ===================================== -->
-                <!-- FIGURE 6: SCATTER PLOT                -->
-                <!-- Altair | Interactive                  -->
-                <!-- ===================================== -->
-
-                <article id="figure-6">
-
-                    <span class="eyebrow">
-                        VISUALIZATION 06 / BOX PLOT
-                    </span>
-
-                    <h3>Attitude and Weekly Usage</h3>
-
-                    <p>
-                        Investigate the relationship between
-                        students' attitudes toward AI and
-                        their weekly usage.
-                    </p>
-
-                    <p class="instructions">
-                        Compare the median and distribution of attitude scores across different weekly AI usage groups.
-                    </p>
-
-                    <iframe
-                        src="plot6.html"
-                        width="100%"
-                        height="500"
-                        style="border: none;"
-                        title="AI Attitude Across Weekly AI Usage Groups">
-                    </iframe>
-
-                    
-
-                    <p class="takeaway">
-                        <b>Takeaway.</b>
-                        Students who spend more time using AI generally have more positive attitudes toward it, but the relationship is not linear. 
-                        Students who use AI for 0–10 hours per week have the lowest median attitude score of 6 and the widest spread of opinions, 
-                        while those who use AI for 10–30 hours have the highest median score of 8. 
-                        Beyond 30 hours, the median levels off at around 7.5, showing that heavier usage does not necessarily lead to a more positive attitude.
-                        Although the 40+ hours group does not have the highest median attitude score, all students in this group reported scores of 7 or higher.
-                    </p>
-
-                </article>
-
-
-                <!-- ===================================== -->
-                <!-- FIGURE 7: SOLID GAUGE CHARTS          -->
+                <!-- FIGURE 8: SOLID GAUGE CHARTS          -->
                 <!-- Tableau | Static                      -->
                 <!-- ===================================== -->
 
-                <article class="wide" id="figure-7">
+                <article class="wide" id="figure-8">
 
                     <span class="eyebrow">
-                        VISUALIZATION 07 / GAUGE CHARTS
+                        VISUALIZATION 08 / GAUGE CHARTS
                     </span>
 
                     <h3>Clarity of AI expectations</h3>
@@ -443,69 +561,6 @@
                     </p>
 
                 </article>
-
-
-                <!-- ===================================== -->
-                <!-- FIGURE 8: FILTERED BAR CHART          -->
-                <!-- Altair | Interactive                  -->
-                <!-- ===================================== -->
-
-                <article class="wide" id="figure-8">
-
-                    <span class="eyebrow">
-                        VISUALIZATION 08 / FILTERED BAR CHART
-                    </span>
-
-                    <h3>AI behavior by sentiment</h3>
-
-                    <p>
-                        Explore how students with different
-                        sentiments toward AI vary in their
-                        usage, reliance, excitement, and concerns.
-                        Sentiment groups are based on attitude toward
-                        AI today (1&ndash;10): Negative (1&ndash;4),
-                        Neutral (5&ndash;6) and Positive (7&ndash;10).
-                    </p>
-
-                    <p class="instructions">
-                        Use the buttons below the chart to filter all six
-                        panels to one sentiment group. The grey tick on each
-                        row marks the value for all students, so you can see
-                        where the selected group differs. Hover over any bar
-                        to see the exact percentage, the number of students,
-                        and the size of the group.
-                    </p>
-
-                    <!-- Interactive Altair Filtered Bar Chart -->
-
-                    <iframe
-                        src="sentiment_bars.html"
-                        title="AI usage, reliance, excitement and concerns by sentiment toward AI"
-                        width="100%"
-                        height="860"
-                        style="border: none;"
-                        loading="lazy">
-                    </iframe>
-
-                    <p class="takeaway">
-                        <b>Takeaway.</b>
-                        Attitude toward AI tracks closely with how much students
-                        use it. 80% of students with a negative attitude use AI
-                        0&ndash;10 hours a week, compared with 29% of positive
-                        students, and 45% of positive students say AI was
-                        involved in more than half of their recent assignments,
-                        compared with 20% of negative students. Concerns,
-                        however, are shared across groups: losing
-                        critical-thinking skills is the top concern overall (55%)
-                        and rises to 80% among negative students, and even 39%
-                        of positive students worry about becoming too dependent
-                        on AI. The negative group is small (15 students), so its
-                        differences should be read as patterns rather than firm
-                        conclusions.
-                    </p>
-
-                </article>
-
 
             </div>
 
